@@ -15,18 +15,18 @@ BattleBots is an auto battler with a 8bit robot theme. The game is made to be in
 
 Below is all links to any pages meant to be accessible. 
 
-This link will direct you to our [problem statement](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/Problem-statement)
+This link will direct you to our [problem statement](https://github.com/Goku3448/BattleBots/wiki/Problem-statement)
 
-This link will direct you to our [end user profile](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/End-user-profile)
+This link will direct you to our [end user profile](https://github.com/Goku3448/BattleBots/wiki/End-user-profile)
 
-This link will direct you to the [user stories](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/User-Stories)
+This link will direct you to the [user stories](https://github.com/Goku3448/BattleBots/wiki/User-Stories)
 
-This link will direct you to the [value proposition and core](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/Quantify-the-value-proposition-&-Define-your-core)
+This link will direct you to the [value proposition and core](https://github.com/Goku3448/BattleBots/wiki/Quantify-the-value-proposition-&-Define-your-core)
 
-This link will direct you to the [Design document](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/Design-document)
+This link will direct you to the [Design document](https://github.com/Goku3448/BattleBots/wiki/Design-document)
 
-This link will direct you to the [Requirements Specification Outline](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/Requirements-Specification-Outline)
+This link will direct you to the [Requirements Specification Outline](https://github.com/Goku3448/BattleBots/wiki/Requirements-Specification-Outline)
 
-This link will direct you to the [Test report](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/Test-report)
+This link will direct you to the [Test report](https://github.com/Goku3448/BattleBots/wiki/Test-report)
 
-This link will direct you to the [Functionality Schedule](https://github.com/NMSU-CS-Cook/cs371-fa2022-project-battle-bots/wiki/Functionality-schedule-(iterations))
+This link will direct you to the [Functionality Schedule](https://github.com/Goku3448/BattleBots/wiki/Functionality-schedule-(iterations))
