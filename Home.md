@@ -1,6 +1,6 @@
 Welcome to the Battlebots wiki!
 
-![MonitorHead wiki](https://user-images.githubusercontent.com/111537884/205171732-fe8b8001-311f-4f75-a746-d759aceb5e5c.png)
+![MonitorHead wiki](https://github.com/Goku3448/BattleBots/blob/main/robot_sprites_GUI/MonitorHead.png)
 
 BattleBots is a game made in java with javaFX by:
 Austin Lunbeck,
